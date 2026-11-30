@@ -1471,6 +1471,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261129T161912Z"
+    },
+    {
+      "id": "20261130T201829Z",
+      "source_url": "https://localbakery.co/",
+      "source_title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+      "theme": "création vidéo IA",
+      "variant": "question",
+      "source_type": "hacker_news",
+      "research_score": 5.45,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 20.88,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "steps",
+        "spotlight",
+        "source",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261130T201829Z"
     }
   ]
 }
