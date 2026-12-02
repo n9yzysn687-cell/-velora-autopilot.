@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261130T201829Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261130T201829Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261130T201829Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261130T201829Z/storyboard.json",
-  "topic": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
-  "source": "https://localbakery.co/",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261202T043408Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261202T043408Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261202T043408Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261202T043408Z/storyboard.json",
+  "topic": "Show HN: Velorn – Open-source video editor with AI generation built in",
+  "source": "https://github.com/VelornLabs/velorn",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
