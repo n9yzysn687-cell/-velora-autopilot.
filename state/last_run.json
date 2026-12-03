@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261202T043408Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261202T043408Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261202T043408Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261202T043408Z/storyboard.json",
-  "topic": "Show HN: Velorn – Open-source video editor with AI generation built in",
-  "source": "https://github.com/VelornLabs/velorn",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261203T090731Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261203T090731Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261203T090731Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261203T090731Z/storyboard.json",
+  "topic": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+  "source": "https://github.com/aws-samples/sample-incident-response-agent",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

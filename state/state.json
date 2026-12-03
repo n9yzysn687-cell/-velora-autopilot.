@@ -66,19 +66,21 @@
     "50676922",
     "50676699",
     "50701055",
-    "50717511"
+    "50717511",
+    "50735289"
   ],
   "runs": {
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1
   },
-  "last_topic": "Show HN: Velorn – Open-source video editor with AI generation built in",
-  "last_source": "https://github.com/VelornLabs/velorn",
+  "last_topic": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+  "last_source": "https://github.com/aws-samples/sample-incident-response-agent",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261202T043408Z",
-  "last_research_score": 6.56,
+  "last_time": "20261203T090731Z",
+  "last_research_score": 5.87,
   "last_research_origin": "hacker_news"
 }
