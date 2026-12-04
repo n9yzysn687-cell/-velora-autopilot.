@@ -1540,6 +1540,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261203T090731Z"
+    },
+    {
+      "id": "20261204T160136Z",
+      "source_url": "https://github.com/maxkxd/extremely-autonomous-agents",
+      "source_title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+      "theme": "outils open source",
+      "variant": "question",
+      "source_type": "hacker_news",
+      "research_score": 5.59,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 20.42,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "split",
+        "chapters",
+        "steps",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261204T160136Z"
     }
   ]
 }
