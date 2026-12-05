@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261204T160136Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261204T160136Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261204T160136Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261204T160136Z/storyboard.json",
-  "topic": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
-  "source": "https://github.com/maxkxd/extremely-autonomous-agents",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261205T162515Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261205T162515Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261205T162515Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261205T162515Z/storyboard.json",
+  "topic": "Dolton – Open-source workspace for the agents of an AI-native team",
+  "source": "https://github.com/dolton-hq/dolton",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

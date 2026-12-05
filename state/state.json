@@ -68,21 +68,23 @@
     "50701055",
     "50717511",
     "50735289",
-    "50744631"
+    "50744631",
+    "50764436"
   ],
   "runs": {
     "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-05": 1
   },
-  "last_topic": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
-  "last_source": "https://github.com/maxkxd/extremely-autonomous-agents",
+  "last_topic": "Dolton – Open-source workspace for the agents of an AI-native team",
+  "last_source": "https://github.com/dolton-hq/dolton",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261204T160136Z",
-  "last_research_score": 5.59,
+  "last_time": "20261205T162515Z",
+  "last_research_score": 5.73,
   "last_research_origin": "hacker_news"
 }
