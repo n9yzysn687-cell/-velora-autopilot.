@@ -69,22 +69,24 @@
     "50717511",
     "50735289",
     "50744631",
-    "50764436"
+    "50764436",
+    "50767881"
   ],
   "runs": {
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
   },
-  "last_topic": "Dolton – Open-source workspace for the agents of an AI-native team",
-  "last_source": "https://github.com/dolton-hq/dolton",
+  "last_topic": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+  "last_source": "https://github.com/arsentev-ai/arsguard",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261205T162515Z",
-  "last_research_score": 5.73,
+  "last_time": "20261206T162543Z",
+  "last_research_score": 5.39,
   "last_research_origin": "hacker_news"
 }

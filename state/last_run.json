@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261205T162515Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261205T162515Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261205T162515Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261205T162515Z/storyboard.json",
-  "topic": "Dolton – Open-source workspace for the agents of an AI-native team",
-  "source": "https://github.com/dolton-hq/dolton",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261206T162543Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261206T162543Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261206T162543Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261206T162543Z/storyboard.json",
+  "topic": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+  "source": "https://github.com/arsentev-ai/arsguard",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
