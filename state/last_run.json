@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261206T162543Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261206T162543Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261206T162543Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261206T162543Z/storyboard.json",
-  "topic": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
-  "source": "https://github.com/arsentev-ai/arsguard",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261207T204944Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261207T204944Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261207T204944Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261207T204944Z/storyboard.json",
+  "topic": "Show HN: Magpie, an open-source trace database for AI agents in Rust",
+  "source": "https://github.com/magpiedb/magpie",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

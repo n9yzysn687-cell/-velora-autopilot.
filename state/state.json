@@ -70,23 +70,25 @@
     "50735289",
     "50744631",
     "50764436",
-    "50767881"
+    "50767881",
+    "50798457"
   ],
   "runs": {
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-04": 1,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 1
   },
-  "last_topic": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
-  "last_source": "https://github.com/arsentev-ai/arsguard",
+  "last_topic": "Show HN: Magpie, an open-source trace database for AI agents in Rust",
+  "last_source": "https://github.com/magpiedb/magpie",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261206T162543Z",
-  "last_research_score": 5.39,
+  "last_time": "20261207T204944Z",
+  "last_research_score": 6.01,
   "last_research_origin": "hacker_news"
 }
