@@ -1632,6 +1632,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261207T204944Z"
+    },
+    {
+      "id": "20261208T193714Z",
+      "source_url": "https://github.com/Slatebox/slatebox",
+      "source_title": "Show HN: Slatebox – Open-source (MIT) Miro alternative for teams and AI agents",
+      "theme": "outils open source",
+      "variant": "question",
+      "source_type": "hacker_news",
+      "research_score": 5.89,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 21.83,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "cards",
+        "source",
+        "spotlight",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261208T193714Z"
     }
   ]
 }

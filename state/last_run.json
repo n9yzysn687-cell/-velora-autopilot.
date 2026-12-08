@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261207T204944Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261207T204944Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261207T204944Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261207T204944Z/storyboard.json",
-  "topic": "Show HN: Magpie, an open-source trace database for AI agents in Rust",
-  "source": "https://github.com/magpiedb/magpie",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261208T193714Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261208T193714Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261208T193714Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261208T193714Z/storyboard.json",
+  "topic": "Show HN: Slatebox – Open-source (MIT) Miro alternative for teams and AI agents",
+  "source": "https://github.com/Slatebox/slatebox",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

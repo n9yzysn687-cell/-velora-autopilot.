@@ -71,7 +71,8 @@
     "50744631",
     "50764436",
     "50767881",
-    "50798457"
+    "50798457",
+    "50808325"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -79,16 +80,17 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   },
-  "last_topic": "Show HN: Magpie, an open-source trace database for AI agents in Rust",
-  "last_source": "https://github.com/magpiedb/magpie",
+  "last_topic": "Show HN: Slatebox – Open-source (MIT) Miro alternative for teams and AI agents",
+  "last_source": "https://github.com/Slatebox/slatebox",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261207T204944Z",
-  "last_research_score": 6.01,
+  "last_time": "20261208T193714Z",
+  "last_research_score": 5.89,
   "last_research_origin": "hacker_news"
 }
