@@ -72,7 +72,8 @@
     "50764436",
     "50767881",
     "50798457",
-    "50808325"
+    "50808325",
+    "50827829"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -81,16 +82,17 @@
     "2026-12-05": 1,
     "2026-12-06": 1,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
   },
-  "last_topic": "Show HN: Slatebox – Open-source (MIT) Miro alternative for teams and AI agents",
-  "last_source": "https://github.com/Slatebox/slatebox",
+  "last_topic": "Show HN: BoxCop – Open-source local guardrails for AI coding agents on macOS",
+  "last_source": "https://github.com/LIT-Protocol/boxcop",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261208T193714Z",
-  "last_research_score": 5.89,
+  "last_time": "20261209T225144Z",
+  "last_research_score": 6.68,
   "last_research_origin": "hacker_news"
 }

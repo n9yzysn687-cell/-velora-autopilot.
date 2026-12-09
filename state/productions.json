@@ -1655,6 +1655,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261208T193714Z"
+    },
+    {
+      "id": "20261209T225144Z",
+      "source_url": "https://github.com/LIT-Protocol/boxcop",
+      "source_title": "Show HN: BoxCop – Open-source local guardrails for AI coding agents on macOS",
+      "theme": "outils open source",
+      "variant": "direct",
+      "source_type": "hacker_news",
+      "research_score": 6.68,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 21.21,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "cards",
+        "split",
+        "chapters",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261209T225144Z"
     }
   ]
 }
