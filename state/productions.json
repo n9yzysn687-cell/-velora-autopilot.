@@ -1678,6 +1678,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261209T225144Z"
+    },
+    {
+      "id": "20261211T001612Z",
+      "source_url": "https://github.com/actava-ai/lattice",
+      "source_title": "Lattice: Open-Source Agent Harness for Scientific Discovery",
+      "theme": "automatisation",
+      "variant": "direct",
+      "source_type": "hacker_news",
+      "research_score": 6.03,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 20.33,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "steps",
+        "spotlight",
+        "source",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261211T001612Z"
     }
   ]
 }
