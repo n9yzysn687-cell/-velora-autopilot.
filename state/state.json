@@ -74,7 +74,8 @@
     "50798457",
     "50808325",
     "50827829",
-    "50845937"
+    "50845937",
+    "50826505"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -85,16 +86,17 @@
     "2026-12-07": 1,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-12": 1
   },
-  "last_topic": "Lattice: Open-Source Agent Harness for Scientific Discovery",
-  "last_source": "https://github.com/actava-ai/lattice",
+  "last_topic": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
+  "last_source": "https://github.com/second-moment-ai/shmem",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261211T001612Z",
-  "last_research_score": 6.03,
+  "last_time": "20261212T003418Z",
+  "last_research_score": 5.51,
   "last_research_origin": "hacker_news"
 }

@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261211T001612Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261211T001612Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261211T001612Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261211T001612Z/storyboard.json",
-  "topic": "Lattice: Open-Source Agent Harness for Scientific Discovery",
-  "source": "https://github.com/actava-ai/lattice",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261212T003418Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261212T003418Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261212T003418Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261212T003418Z/storyboard.json",
+  "topic": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
+  "source": "https://github.com/second-moment-ai/shmem",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
