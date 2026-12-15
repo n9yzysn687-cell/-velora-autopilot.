@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261213T225433Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261213T225433Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261213T225433Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261213T225433Z/storyboard.json",
-  "topic": "Show HN: Provost – Open-source IT service desk built for AI agents",
-  "source": "https://github.com/vizentro-labs/provost",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261215T034325Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261215T034325Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261215T034325Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261215T034325Z/storyboard.json",
+  "topic": "Show HN: Grad – open-source post-training stack for developers",
+  "source": "https://github.com/gradiated/grad",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

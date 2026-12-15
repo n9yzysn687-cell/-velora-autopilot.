@@ -76,7 +76,8 @@
     "50827829",
     "50845937",
     "50826505",
-    "50879120"
+    "50879120",
+    "50893397"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -89,16 +90,17 @@
     "2026-12-09": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-15": 1
   },
-  "last_topic": "Show HN: Provost – Open-source IT service desk built for AI agents",
-  "last_source": "https://github.com/vizentro-labs/provost",
+  "last_topic": "Show HN: Grad – open-source post-training stack for developers",
+  "last_source": "https://github.com/gradiated/grad",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261213T225433Z",
-  "last_research_score": 5.97,
+  "last_time": "20261215T034325Z",
+  "last_research_score": 5.87,
   "last_research_origin": "hacker_news"
 }
