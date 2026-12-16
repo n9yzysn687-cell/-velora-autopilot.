@@ -1770,6 +1770,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261215T034325Z"
+    },
+    {
+      "id": "20261216T025828Z",
+      "source_url": "https://github.com/hubnx/video",
+      "source_title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
+      "theme": "outils open source",
+      "variant": "question",
+      "source_type": "hacker_news",
+      "research_score": 6.62,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 21.25,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "spotlight",
+        "steps",
+        "chapters",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261216T025828Z"
     }
   ]
 }

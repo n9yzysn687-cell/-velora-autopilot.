@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261215T034325Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261215T034325Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261215T034325Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261215T034325Z/storyboard.json",
-  "topic": "Show HN: Grad – open-source post-training stack for developers",
-  "source": "https://github.com/gradiated/grad",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261216T025828Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261216T025828Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261216T025828Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261216T025828Z/storyboard.json",
+  "topic": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
+  "source": "https://github.com/hubnx/video",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

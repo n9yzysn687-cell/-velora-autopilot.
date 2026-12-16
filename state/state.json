@@ -77,7 +77,8 @@
     "50845937",
     "50826505",
     "50879120",
-    "50893397"
+    "50893397",
+    "50909662"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -91,16 +92,17 @@
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
   },
-  "last_topic": "Show HN: Grad – open-source post-training stack for developers",
-  "last_source": "https://github.com/gradiated/grad",
+  "last_topic": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
+  "last_source": "https://github.com/hubnx/video",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261215T034325Z",
-  "last_research_score": 5.87,
+  "last_time": "20261216T025828Z",
+  "last_research_score": 6.62,
   "last_research_origin": "hacker_news"
 }
