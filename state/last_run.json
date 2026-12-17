@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261216T025828Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261216T025828Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261216T025828Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261216T025828Z/storyboard.json",
-  "topic": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
-  "source": "https://github.com/hubnx/video",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261217T142556Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261217T142556Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261217T142556Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261217T142556Z/storyboard.json",
+  "topic": "Show HN: New Day – open-source ERP built for AI agents, deterministic ledger",
+  "source": "https://github.com/integrated-ee/newday-erp",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
