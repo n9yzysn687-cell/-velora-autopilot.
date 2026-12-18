@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261217T142556Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261217T142556Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261217T142556Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261217T142556Z/storyboard.json",
-  "topic": "Show HN: New Day – open-source ERP built for AI agents, deterministic ledger",
-  "source": "https://github.com/integrated-ee/newday-erp",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261218T135748Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261218T135748Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261218T135748Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261218T135748Z/storyboard.json",
+  "topic": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+  "source": "https://github.com/openspans/openspans",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

@@ -79,7 +79,8 @@
     "50879120",
     "50893397",
     "50909662",
-    "50934224"
+    "50934224",
+    "50936318"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -95,16 +96,17 @@
     "2026-12-13": 1,
     "2026-12-15": 1,
     "2026-12-16": 1,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-18": 1
   },
-  "last_topic": "Show HN: New Day – open-source ERP built for AI agents, deterministic ledger",
-  "last_source": "https://github.com/integrated-ee/newday-erp",
+  "last_topic": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+  "last_source": "https://github.com/openspans/openspans",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261217T142556Z",
-  "last_research_score": 5.93,
+  "last_time": "20261218T135748Z",
+  "last_research_score": 5.84,
   "last_research_origin": "hacker_news"
 }
