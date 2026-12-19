@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261218T135748Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261218T135748Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261218T135748Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261218T135748Z/storyboard.json",
-  "topic": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
-  "source": "https://github.com/openspans/openspans",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261219T131800Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261219T131800Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261219T131800Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261219T131800Z/storyboard.json",
+  "topic": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
+  "source": "https://github.com/tirai-ai/ronce",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

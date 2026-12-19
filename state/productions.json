@@ -1839,6 +1839,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261218T135748Z"
+    },
+    {
+      "id": "20261219T131800Z",
+      "source_url": "https://github.com/tirai-ai/ronce",
+      "source_title": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
+      "theme": "automatisation",
+      "variant": "direct",
+      "source_type": "hacker_news",
+      "research_score": 5.79,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 20.96,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "source",
+        "cards",
+        "split",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261219T131800Z"
     }
   ]
 }
