@@ -81,7 +81,8 @@
     "50909662",
     "50934224",
     "50936318",
-    "50959499"
+    "50959499",
+    "50971829"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -99,16 +100,17 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
-  "last_topic": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
-  "last_source": "https://github.com/tirai-ai/ronce",
+  "last_topic": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+  "last_source": "https://github.com/odtboun/app-harness",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261219T131800Z",
+  "last_time": "20261220T132726Z",
   "last_research_score": 5.79,
   "last_research_origin": "hacker_news"
 }
