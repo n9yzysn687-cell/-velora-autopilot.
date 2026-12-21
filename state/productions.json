@@ -1885,6 +1885,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261220T132726Z"
+    },
+    {
+      "id": "20261221T165542Z",
+      "source_url": "https://github.com/boxlite-ai/boxlite",
+      "source_title": "Show HN: BoxLite – Open-source microVMs for code your AI agent writes",
+      "theme": "outils open source",
+      "variant": "direct",
+      "source_type": "hacker_news",
+      "research_score": 6.03,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 21.46,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "split",
+        "cards",
+        "source",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261221T165542Z"
     }
   ]
 }
