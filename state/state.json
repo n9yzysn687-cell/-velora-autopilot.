@@ -83,7 +83,8 @@
     "50936318",
     "50959499",
     "50971829",
-    "50992317"
+    "50992317",
+    "51000902"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -103,16 +104,17 @@
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
   },
-  "last_topic": "Show HN: BoxLite – Open-source microVMs for code your AI agent writes",
-  "last_source": "https://github.com/boxlite-ai/boxlite",
+  "last_topic": "Cline: Open-source AI coding agent for VS Code",
+  "last_source": "https://github.com/cline/cline",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261221T165542Z",
-  "last_research_score": 6.03,
+  "last_time": "20261222T150330Z",
+  "last_research_score": 5.87,
   "last_research_origin": "hacker_news"
 }

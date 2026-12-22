@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261221T165542Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261221T165542Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261221T165542Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261221T165542Z/storyboard.json",
-  "topic": "Show HN: BoxLite – Open-source microVMs for code your AI agent writes",
-  "source": "https://github.com/boxlite-ai/boxlite",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261222T150330Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261222T150330Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261222T150330Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261222T150330Z/storyboard.json",
+  "topic": "Cline: Open-source AI coding agent for VS Code",
+  "source": "https://github.com/cline/cline",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
