@@ -84,7 +84,8 @@
     "50959499",
     "50971829",
     "50992317",
-    "51000902"
+    "51000902",
+    "51021560"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -105,16 +106,17 @@
     "2026-12-19": 1,
     "2026-12-20": 1,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
   },
-  "last_topic": "Cline: Open-source AI coding agent for VS Code",
-  "last_source": "https://github.com/cline/cline",
+  "last_topic": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
+  "last_source": "https://github.com/Scalerize/InfiniteGpu",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261222T150330Z",
-  "last_research_score": 5.87,
+  "last_time": "20261223T145650Z",
+  "last_research_score": 6.8,
   "last_research_origin": "hacker_news"
 }
