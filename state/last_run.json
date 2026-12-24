@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261223T145650Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261223T145650Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261223T145650Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261223T145650Z/storyboard.json",
-  "topic": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
-  "source": "https://github.com/Scalerize/InfiniteGpu",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261224T145338Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261224T145338Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261224T145338Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261224T145338Z/storyboard.json",
+  "topic": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+  "source": "https://github.com/voyager67/freefall-windows",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

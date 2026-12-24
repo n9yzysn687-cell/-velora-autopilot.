@@ -1954,6 +1954,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261223T145650Z"
+    },
+    {
+      "id": "20261224T145338Z",
+      "source_url": "https://github.com/voyager67/freefall-windows",
+      "source_title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+      "theme": "outils open source",
+      "variant": "question",
+      "source_type": "hacker_news",
+      "research_score": 5.63,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 20.71,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "steps",
+        "spotlight",
+        "source",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20261224T145338Z"
     }
   ]
 }

@@ -85,7 +85,8 @@
     "50971829",
     "50992317",
     "51000902",
-    "51021560"
+    "51021560",
+    "51023536"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -107,16 +108,17 @@
     "2026-12-20": 1,
     "2026-12-21": 1,
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
   },
-  "last_topic": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
-  "last_source": "https://github.com/Scalerize/InfiniteGpu",
+  "last_topic": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+  "last_source": "https://github.com/voyager67/freefall-windows",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261223T145650Z",
-  "last_research_score": 6.8,
+  "last_time": "20261224T145338Z",
+  "last_research_score": 5.63,
   "last_research_origin": "hacker_news"
 }
