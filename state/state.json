@@ -86,7 +86,8 @@
     "50992317",
     "51000902",
     "51021560",
-    "51023536"
+    "51023536",
+    "51038833"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -109,16 +110,17 @@
     "2026-12-21": 1,
     "2026-12-22": 1,
     "2026-12-23": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
   },
-  "last_topic": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
-  "last_source": "https://github.com/voyager67/freefall-windows",
+  "last_topic": "Show HN: EdgeForager is a free open-source AI agent for market research",
+  "last_source": "https://github.com/weijianzhg/edgeforager",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261224T145338Z",
-  "last_research_score": 5.63,
+  "last_time": "20261225T145000Z",
+  "last_research_score": 5.72,
   "last_research_origin": "hacker_news"
 }
