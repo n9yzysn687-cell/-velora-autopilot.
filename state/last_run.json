@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261225T145000Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261225T145000Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261225T145000Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261225T145000Z/storyboard.json",
-  "topic": "Show HN: EdgeForager is a free open-source AI agent for market research",
-  "source": "https://github.com/weijianzhg/edgeforager",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261226T141509Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261226T141509Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261226T141509Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261226T141509Z/storyboard.json",
+  "topic": "Vrakhir – open-source AI-agent-first Yoast alternative written in Blood",
+  "source": "https://github.com/sergiotapia/vrakhir",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
