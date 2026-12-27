@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261226T141509Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261226T141509Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261226T141509Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261226T141509Z/storyboard.json",
-  "topic": "Vrakhir – open-source AI-agent-first Yoast alternative written in Blood",
-  "source": "https://github.com/sergiotapia/vrakhir",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261227T143805Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261227T143805Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261227T143805Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261227T143805Z/storyboard.json",
+  "topic": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+  "source": "https://github.com/rockpunkgod/coevon",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
