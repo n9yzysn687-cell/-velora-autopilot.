@@ -89,7 +89,8 @@
     "51023536",
     "51038833",
     "51057616",
-    "51070732"
+    "51070732",
+    "51085231"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -115,16 +116,17 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
   },
-  "last_topic": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
-  "last_source": "https://github.com/rockpunkgod/coevon",
+  "last_topic": "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics",
+  "last_source": "https://github.com/giulioea/DiodeBug-core",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261227T143805Z",
-  "last_research_score": 5.22,
+  "last_time": "20261228T175414Z",
+  "last_research_score": 5.19,
   "last_research_origin": "hacker_news"
 }
