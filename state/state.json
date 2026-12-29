@@ -90,7 +90,8 @@
     "51038833",
     "51057616",
     "51070732",
-    "51085231"
+    "51085231",
+    "51093775"
   ],
   "runs": {
     "2026-12-02": 1,
@@ -117,16 +118,17 @@
     "2026-12-25": 1,
     "2026-12-26": 1,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-29": 1
   },
-  "last_topic": "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics",
-  "last_source": "https://github.com/giulioea/DiodeBug-core",
+  "last_topic": "RedClaw, an open-source red team for AI agents",
+  "last_source": "https://github.com/1clawAI/redclaw",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20261228T175414Z",
-  "last_research_score": 5.19,
+  "last_time": "20261229T155035Z",
+  "last_research_score": 6.04,
   "last_research_origin": "hacker_news"
 }

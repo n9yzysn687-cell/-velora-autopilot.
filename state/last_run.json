@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261228T175414Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261228T175414Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261228T175414Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261228T175414Z/storyboard.json",
-  "topic": "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics",
-  "source": "https://github.com/giulioea/DiodeBug-core",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261229T155035Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261229T155035Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261229T155035Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261229T155035Z/storyboard.json",
+  "topic": "RedClaw, an open-source red team for AI agents",
+  "source": "https://github.com/1clawAI/redclaw",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
