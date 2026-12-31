@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261230T151557Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261230T151557Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261230T151557Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261230T151557Z/storyboard.json",
-  "topic": "Show HN: Fincept – open-source finance terminal operated by AI agents",
-  "source": "https://github.com/Fincept-Corporation/FinceptTerminal",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261231T152105Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261231T152105Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261231T152105Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20261231T152105Z/storyboard.json",
+  "topic": "Ixway – Open-Source AI Gateway for Coding Agents, Apps and Teams in Elixir",
+  "source": "https://github.com/Ixway-Labs/ixway",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }
