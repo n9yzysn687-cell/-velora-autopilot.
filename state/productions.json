@@ -2138,6 +2138,29 @@
       ],
       "status": "DRAFT_REVIEW_REQUIRED",
       "created_at": "20261231T152105Z"
+    },
+    {
+      "id": "20270101T155213Z",
+      "source_url": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security",
+      "source_title": "Show HN:Free security skills for AI agents (MIT, open source)",
+      "theme": "outils open source",
+      "variant": "question",
+      "source_type": "hacker_news",
+      "research_score": 5.02,
+      "script_type": "template",
+      "video_engine": "motion_design",
+      "duration_seconds": 20.54,
+      "director_version": "V3.2",
+      "scene_count": 5,
+      "layout_sequence": [
+        "hero",
+        "cards",
+        "source",
+        "spotlight",
+        "finale"
+      ],
+      "status": "DRAFT_REVIEW_REQUIRED",
+      "created_at": "20270101T155213Z"
     }
   ]
 }
