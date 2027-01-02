@@ -1,10 +1,10 @@
 {
   "status": "draft_ready",
-  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20270101T155213Z/short.mp4",
-  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20270101T155213Z/manifest.json",
-  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20270101T155213Z/research.json",
-  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20270101T155213Z/storyboard.json",
-  "topic": "Show HN:Free security skills for AI agents (MIT, open source)",
-  "source": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security",
+  "video": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20270102T143650Z/short.mp4",
+  "manifest": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20270102T143650Z/manifest.json",
+  "research_report": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20270102T143650Z/research.json",
+  "storyboard": "/home/runner/work/-velora-autopilot./-velora-autopilot./output/20270102T143650Z/storyboard.json",
+  "topic": "Your AI agent doesn't have to come from your LLM provider",
+  "source": "https://github.com/gihnius/sidekick",
   "quality_gate": "SOURCE_DISCOVERY_ONLY_HUMAN_FACT_CHECK_REQUIRED"
 }

@@ -94,19 +94,21 @@
     "51093775",
     "51114328",
     "51114814",
-    "51103706"
+    "51103706",
+    "51160370"
   ],
   "runs": {
-    "2027-01-01": 1
+    "2027-01-01": 1,
+    "2027-01-02": 1
   },
-  "last_topic": "Show HN:Free security skills for AI agents (MIT, open source)",
-  "last_source": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security",
+  "last_topic": "Your AI agent doesn't have to come from your LLM provider",
+  "last_source": "https://github.com/gihnius/sidekick",
   "last_status": "draft_ready",
   "last_error": "",
   "failed_topics": {
     "48609994": 1
   },
-  "last_time": "20270101T155213Z",
-  "last_research_score": 5.02,
+  "last_time": "20270102T143650Z",
+  "last_research_score": 5.22,
   "last_research_origin": "hacker_news"
 }
